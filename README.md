@@ -300,6 +300,10 @@ Paperclip is a full control plane, not a wrapper. Before you build any of this y
 
 Open source. Self-hosted. No Paperclip account required.
 
+Deploy Paperclip on Sealos with PostgreSQL, persistent application storage, and optional S3-compatible object storage:
+
+[![Deploy on Sealos](https://sealos.io/Deploy-on-Sealos.svg)](https://sealos.io/products/app-store/paperclip)
+
 ```bash
 curl -fsSLO https://paperclip.ing/install.sh
 curl -fsSLO https://paperclip.ing/install.sh.sha256
